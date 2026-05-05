@@ -1,0 +1,16 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# LARGE DATASETS (The 10k files)
+continuous_fire-6/
+runs/
+
+# LARGE MODEL WEIGHTS (The .pt files)
+*.pt
+
+# OS files
+.DS_Store

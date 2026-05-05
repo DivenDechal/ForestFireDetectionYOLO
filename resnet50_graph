@@ -1,0 +1,36 @@
+digraph {
+	graph [size="12,12"]
+	node [align=left fontname=monospace fontsize=10 height=0.2 ranksep=0.1 shape=box style=filled]
+	1899843687424 [label="
+ (1, 10)" fillcolor=darkolivegreen1]
+	1901249383440 [label=AddmmBackward0]
+	1901249385792 -> 1901249383440
+	1899843689264 [label="fc1.bias
+ (10)" fillcolor=lightblue]
+	1899843689264 -> 1901249385792
+	1901249385792 [label=AccumulateGrad]
+	1901249386800 -> 1901249383440
+	1901249386800 [label=ViewBackward0]
+	1901249393760 -> 1901249386800
+	1901249393760 [label=ReluBackward0]
+	1901249383536 -> 1901249393760
+	1901249383536 [label=ConvolutionBackward0]
+	1901249384640 -> 1901249383536
+	1899843688784 [label="conv1.weight
+ (16, 1, 3, 3)" fillcolor=lightblue]
+	1899843688784 -> 1901249384640
+	1901249384640 [label=AccumulateGrad]
+	1901249395248 -> 1901249383536
+	1899843687104 [label="conv1.bias
+ (16)" fillcolor=lightblue]
+	1899843687104 -> 1901249395248
+	1901249395248 [label=AccumulateGrad]
+	1901249390928 -> 1901249383440
+	1901249390928 [label=TBackward0]
+	1901249383488 -> 1901249390928
+	1899843689424 [label="fc1.weight
+ (10, 10816)" fillcolor=lightblue]
+	1899843689424 -> 1901249383488
+	1901249383488 [label=AccumulateGrad]
+	1901249383440 -> 1899843687424
+}
